@@ -59,7 +59,7 @@ jobs:
           --config p/owasp-top-ten --config p/java --config p/python --config p/dockerfile --config p/secrets .
       - name: Subir SARIF a Code scanning
         if: always() && hashFiles('semgrep.sarif') != ''
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with: {sarif_file: semgrep.sarif, category: semgrep}
 
   pip-audit:
@@ -98,7 +98,7 @@ jobs:
           output: trivy-repo.sarif
       - name: Subir SARIF a Code scanning
         if: always() && hashFiles('trivy-repo.sarif') != ''
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with: {sarif_file: trivy-repo.sarif, category: trivy-repo}
       # Informativo (no bloquea): Dockerfiles y docker-compose mal configurados (root, sin healthcheck, etc.)
       - uses: aquasecurity/trivy-action@0.28.0
