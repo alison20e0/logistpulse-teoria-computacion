@@ -20,4 +20,4 @@ Desde la carpeta `deberes/teoria-computacion`:
 
 ## Límites de la verificación
 
-Lo que se verificó y lo que no está en la sección 5 del informe y en la declaración de uso de IA.
+Lo que se verificó y lo que no se verificó está en la sección 5 del informe y en la declaración de uso de IA.
